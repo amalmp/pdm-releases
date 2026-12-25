@@ -13,10 +13,13 @@ installer is not a source-code license.
 - App beta: versioned prerelease tags such as `app-v0.9.0-beta.1`.
 - Components: separately versioned `tools-...` tags, not app updates.
 
-These tag names describe the layout, not an announcement of available builds.
-No public app or component release has been approved or uploaded yet.
+These tag names describe the release streams. Published beta prereleases and
+release assets are listed on the [GitHub Releases page](https://github.com/amalmp/pdm-releases/releases).
+A published prerelease is not a general availability announcement. Beta access
+and application licensing remain separate from public asset availability.
 
-Get product information and release availability at https://pdm.videodrive.in.
+Get product information, system requirements, and release availability at the
+[official PDM Pro website](https://pdmpro.com/).
 
 ## Distribution Safety
 
